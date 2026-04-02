@@ -1,0 +1,15 @@
+[package]
+name = "ytcmodle_core"
+version = "0.1.0"
+edition = "2021"
+description = "Jaccard and set-intersection primitives for ytcmodle (YtcModle)"
+authors = ["余天赐 <yutianci@example.com>"]
+license = "MIT"
+
+[lib]
+name = "ytcmodle_core"
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+
+[dev-dependencies]

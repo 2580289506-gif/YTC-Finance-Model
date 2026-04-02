@@ -1,0 +1,2 @@
+[console_scripts]
+ytcmodle-demo = ytcmodle.cli:main
